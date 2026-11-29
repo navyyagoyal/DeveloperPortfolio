@@ -28,8 +28,8 @@ drwxr-xr-x@  6 navyyagoyal  staff    192 17 Sep 14:02 CSS.html
 drwxr-xr-x@ 13 navyyagoyal  staff    416  5 Nov 13:49 cssownpractice.html
 drwx------+  8 navyyagoyal  staff    256 30 Nov 03:09 Desktop
 drwxr-xr-x   7 navyyagoyal  staff    224 30 Nov 02:26 developer-portfolio
-drwxr-xr-x   9 navyyagoyal  staff    288 17 Nov 19:04 DeveloperPortfolio
-drwxr-xr-x   5 navyyagoyal  staff    160 17 Nov 19:14 DeveloperPortfolio_Backups
+drwxr-xr-x  10 navyyagoyal  staff    320 30 Nov 03:25 DeveloperPortfolio
+drwxr-xr-x   7 navyyagoyal  staff    224 30 Nov 03:25 DeveloperPortfolio_Backups
 drwx------+  5 navyyagoyal  staff    160 24 Nov 14:12 Documents
 drwx------+ 19 navyyagoyal  staff    608 30 Nov 02:42 Downloads
 drwxr-xr-x@  2 navyyagoyal  staff     64  8 Oct 11:10 folder1
@@ -49,15 +49,15 @@ drwxr-xr-x@  6 navyyagoyal  staff    192 21 Oct 17:22 portfolio
 drwxr-xr-x   7 navyyagoyal  staff    224  8 Oct 12:09 practice
 drwxr-xr-x+  5 navyyagoyal  staff    160 28 Nov 12:07 Public
 USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
-navyyagoyal      25160   7.3  1.4 489361200 230496   ??  R    11:54PM  25:30.30 /Applications/RustDesk.app/Contents/MacOS/RustDesk
-_windowserver      911   6.2  1.2 492577904 203696   ??  Ss   22Sep26 2376:06.88 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
-navyyagoyal      24989   2.0  1.2 561851856 203952   ??  Ss   10:59PM   4:32.34 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
-navyyagoyal      28184   1.9  0.5 489346576  86000   ??  S     2:50AM   0:11.61 /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
-navyyagoyal      99342   1.7  0.1 488915552  18032   ??  S    17Nov26   4:21.84 /usr/libexec/replayd
-_driverkit       85984   1.6  0.3 488916416  45296   ??  Ss   11Nov26  79:54.88 /System/Library/DriverExtensions/AppleCentauriAlpha.dext/AppleCentauriAlpha com.apple.driver.AppleCentauriAlpha 0x1000cbe90 com.apple.driver.AppleCentauriAlpha
-navyyagoyal       1541   1.3  0.5 489506704  87568   ??  S    22Sep26 353:08.98 /System/Library/CoreServices/ControlCenter.app/Contents/MacOS/ControlCenter
-navyyagoyal      24751   1.3  1.0 495645344 174928   ??  S     7:11PM   9:36.00 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari
-navyyagoyal      25190   1.3  0.1 465323920  16832   ??  Ss   11:54PM   1:46.78 /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTEncoderXPCService.xpc/Contents/MacOS/VTEncoderXPCService
+navyyagoyal      25160   7.5  1.2 489339120 208832   ??  S    11:54PM  26:14.16 /Applications/RustDesk.app/Contents/MacOS/RustDesk
+root                 1   6.6  0.1 488728240  20912   ??  Ss   22Sep26 355:04.46 /sbin/launchd
+navyyagoyal      99342   4.7  0.1 488915552  18048   ??  S    17Nov26   4:28.18 /usr/libexec/replayd
+navyyagoyal      28184   1.9  0.5 489346560  86816   ??  S     2:50AM   0:15.11 /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
+navyyagoyal      24989   1.8  1.2 561851056 208256   ??  Ss   10:59PM   4:36.94 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+navyyagoyal        870   1.8  0.0 488722336   5360   ??  S    22Sep26  22:58.07 /usr/sbin/cfprefsd agent
+navyyagoyal      24751   1.4  1.0 495699440 167760   ??  S     7:11PM   9:49.18 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari
+_driverkit       85984   1.4  0.3 488916304  45520   ??  Ss   11Nov26  80:01.12 /System/Library/DriverExtensions/AppleCentauriAlpha.dext/AppleCentauriAlpha com.apple.driver.AppleCentauriAlpha 0x1000cbe90 com.apple.driver.AppleCentauriAlpha
+_windowserver      911   1.4  1.2 492630896 204880   ??  Ss   22Sep26 2376:49.12 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
 Filesystem                               Size    Used   Avail Capacity iused ifree %iused  Mounted on
 /dev/disk3s1s1                          460Gi    13Gi   343Gi     4%    484k  3.6G    0%   /
 devfs                                   201Ki   201Ki     0Bi   100%     696     0  100%   /dev
