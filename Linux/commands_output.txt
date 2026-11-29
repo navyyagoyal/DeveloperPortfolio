@@ -1,80 +1,5 @@
-total 184
-drwxr-x---@  49 navyyagoyal  staff   1568 17 Nov 19:03 .
-drwxr-xr-x    5 root         admin    160 22 Sep 05:24 ..
-drwxr-xr-x@  16 navyyagoyal  staff    512  4 Oct 01:49 .anydesk
--r--------    1 navyyagoyal  staff      7  4 Sep 18:48 .CFUserTextEncoding
-drwx------@   5 navyyagoyal  staff    160  6 Sep 01:44 .copilot
--rw-r--r--@   1 navyyagoyal  staff  18436 17 Nov 14:10 .DS_Store
--rw-r--r--    1 navyyagoyal  staff    107 13 Nov 23:14 .gitconfig
--rw-r--r--    1 navyyagoyal  staff      0  3 Oct 12:11 .hidden-config
--rw-------    1 navyyagoyal  staff     20 13 Nov 23:34 .lesshst
-drwx------+ 264 navyyagoyal  staff   8448 14 Nov 23:20 .Trash
--rw-------    1 navyyagoyal  staff    832 13 Nov 21:18 .viminfo
-drwxr-xr-x@   6 navyyagoyal  staff    192  4 Oct 19:49 .vscode
-drwxr-xr-x@   3 navyyagoyal  staff     96  4 Sep 19:33 .vscode-shared
--rw-------    1 navyyagoyal  staff  19703 14 Nov 19:18 .zsh_history
-drwx------   14 navyyagoyal  staff    448 17 Nov 19:03 .zsh_sessions
-drwxr-xr-x    4 navyyagoyal  staff    128 13 Nov 23:14 API_Practical
-drwxr-xr-x    7 navyyagoyal  staff    224 14 Sep 19:19 assigment
--rw-r--r--@   1 navyyagoyal  staff      0 14 Sep 14:08 assigment2.html
-drwxr-xr-x    5 navyyagoyal  staff    160  9 Oct 21:40 cse103_backups
-drwxr-xr-x    4 navyyagoyal  staff    128 13 Nov 18:36 cse103_lab
-drwxr-xr-x@   6 navyyagoyal  staff    192 17 Sep 14:02 CSS.html
--rw-r--r--@   1 navyyagoyal  staff    284 16 Sep 11:17 cssclass.html
-drwxr-xr-x@  13 navyyagoyal  staff    416  5 Nov 13:49 cssownpractice.html
-drwx------+  51 navyyagoyal  staff   1632 16 Nov 11:37 Desktop
-drwxr-xr-x    9 navyyagoyal  staff    288 17 Nov 19:04 DeveloperPortfolio
-drwx------+   8 navyyagoyal  staff    256  8 Oct 19:41 Documents
-drwx------+ 205 navyyagoyal  staff   6560 16 Nov 12:27 Downloads
-drwxr-xr-x    2 navyyagoyal  staff     64  8 Oct 11:10 folder1
-drwxr-xr-x@   3 navyyagoyal  staff     96 18 Oct 22:53 homework2.html
--rw-r--r--@   1 navyyagoyal  staff      0  4 Sep 19:36 html
-drwxr-xr-x   13 navyyagoyal  staff    416 14 Sep 14:06 html folder
--rw-r--r--@   1 navyyagoyal  staff      0  6 Sep 01:21 index.html
-drwx------@  92 navyyagoyal  staff   2944 18 Oct 22:39 Library
-drwx------    5 navyyagoyal  staff    160  4 Oct 01:33 Movies
-drwx------+   4 navyyagoyal  staff    128  6 Sep 12:02 Music
-drwxr-xr-x@   3 navyyagoyal  staff     96 27 Sep 14:35 newwebsite.html
--rw-r--r--    1 navyyagoyal  staff     12  8 Oct 11:16 notes.txt
--rwxrw-r--    1 navyyagoyal  staff      9  6 Oct 10:32 p1.py.save
-drwx------+   4 navyyagoyal  staff    128  4 Sep 18:48 Pictures
-drwxr-xr-x@   6 navyyagoyal  staff    192 21 Oct 17:22 portfolio
--rw-r--r--@   1 navyyagoyal  staff   1222 21 Oct 11:19 portfolio.html
-drwxr-xr-x    7 navyyagoyal  staff    224  8 Oct 12:09 practice
-drwxr-xr-x+   4 navyyagoyal  staff    128  4 Sep 18:48 Public
--rwxrw-r--@   1 navyyagoyal  staff   1078  8 Oct 19:42 script1_helllo.sh
--rwxrw-r--    1 navyyagoyal  staff    395  8 Oct 19:48 script1_hello.sh
--rw-------    1 navyyagoyal  staff    400  8 Oct 12:18 script1.sh.save
--rw-------    1 navyyagoyal  staff    431  8 Oct 19:39 script2.sh.save
--rwxrw-r--    1 navyyagoyal  staff    120  8 Oct 12:01 script3.sh.save
--rwxrw-r--@   1 navyyagoyal  staff      0  4 Oct 19:53 style.css
-USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
-_windowserver      911   4.0  1.4 492333312 235200   ??  Ss   22Sep26 1794:36.65 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
-navyyagoyal      89058   1.3  0.5 489353024  79200   ??  S    Fri09PM   1:09.46 /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
-navyyagoyal      85306   1.0  2.2 490273072 368592   ??  S    Tue11PM 164:13.90 /Applications/WhatsApp.app/Contents/MacOS/WhatsApp
-root               605   0.6  0.0 488731456   5264   ??  Ss   22Sep26  27:27.83 /usr/sbin/cfprefsd daemon
-navyyagoyal        496   0.6  0.1 488854112  17952   ??  S     7:06PM   0:00.07 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
-_driverkit       85984   0.6  0.3 488915200  48448   ??  Ss   Wed06PM  28:45.30 /System/Library/DriverExtensions/AppleCentauriAlpha.dext/AppleCentauriAlpha com.apple.driver.AppleCentauriAlpha 0x1000cbe90 com.apple.driver.AppleCentauriAlpha
-root               572   0.5  0.1 488840352  10816   ??  Ss   22Sep26  17:05.80 /usr/libexec/opendirectoryd
-navyyagoyal       1541   0.5  0.5 489478832  90272   ??  S    22Sep26 268:13.29 /System/Library/CoreServices/ControlCenter.app/Contents/MacOS/ControlCenter
-root             31291   0.4  0.1 488772608  14592   ??  Ss    7Oct26   8:43.90 /usr/libexec/wifip2pd
-Filesystem                               Size    Used   Avail Capacity iused ifree %iused  Mounted on
-/dev/disk3s1s1                          460Gi    13Gi   348Gi     4%    484k  3.6G    0%   /
-devfs                                   198Ki   198Ki     0Bi   100%     686     0  100%   /dev
-/dev/disk3s6                            460Gi   4.0Gi   348Gi     2%       4  3.6G    0%   /System/Volumes/VM
-/dev/disk3s2                            460Gi    11Gi   348Gi     4%    1.3k  3.6G    0%   /System/Volumes/Preboot
-/dev/disk3s4                            460Gi    52Mi   348Gi     1%     114  3.6G    0%   /System/Volumes/Update
-/dev/disk1s2                            550Mi   6.0Mi   527Mi     2%       1  5.4M    0%   /System/Volumes/xarts
-/dev/disk1s1                            550Mi   5.9Mi   527Mi     2%      42  5.4M    0%   /System/Volumes/iSCPreboot
-/dev/disk1s3                            550Mi   6.6Mi   527Mi     2%     904  5.4M    0%   /System/Volumes/Hardware
-/dev/disk3s5                            460Gi    81Gi   348Gi    19%    806k  3.6G    0%   /System/Volumes/Data
-map auto_home                             0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
-/dev/disk3s3                            460Gi   3.7Gi   348Gi     2%     149  3.6G    0%   /Volumes/Recovery
-/Applications/iCloudEMSV2.app/Wrapper   460Gi    69Gi   364Gi    16%    641k  3.8G    0%   /private/var/folders/xw/xnh3xw451qj2tjjhdwpfws9h0000gn/X/7CB7C2F5-07EE-50B6-8FDF-677B4031D2EC
-/dev/disk2s1                            5.0Gi   1.3Gi   3.7Gi    26%      49   39M    0%   /System/Volumes/Update/SFR/mnt1
-PhysMem: 15G used (2946M wired, 3806M compressor), 149M unused.
 total 208
-drwxr-x---@ 49 navyyagoyal  staff   1568 30 Nov 02:50 .
+drwxr-x---@ 49 navyyagoyal  staff   1568 30 Nov 03:19 .
 drwxr-xr-x   5 root         admin    160 22 Sep 05:24 ..
 drwxr-xr-x@ 16 navyyagoyal  staff    512  4 Oct 01:49 .anydesk
 -r--------   1 navyyagoyal  staff      7  4 Sep 18:48 .CFUserTextEncoding
@@ -83,82 +8,7 @@ drwx------@  8 navyyagoyal  staff    256 23 Nov 12:43 .copilot
 -rw-r--r--@  1 navyyagoyal  staff  24580 30 Nov 01:22 .DS_Store
 -rw-r--r--   1 navyyagoyal  staff    107 13 Nov 23:14 .gitconfig
 -rw-r--r--   1 navyyagoyal  staff      0  3 Oct 12:11 .hidden-config
--rw-------   1 navyyagoyal  staff     20 30 Nov 02:22 .lesshst
-drwxr-xr-x   3 navyyagoyal  staff     96 30 Nov 00:12 .local
-drwxr-xr-x   5 navyyagoyal  staff    160 20 Nov 02:19 .npm
-drwx------+ 77 navyyagoyal  staff   2464 29 Nov 20:29 .Trash
--rw-------   1 navyyagoyal  staff    832 13 Nov 21:18 .viminfo
-drwxr-xr-x@  6 navyyagoyal  staff    192  4 Oct 19:49 .vscode
-drwxr-xr-x@  3 navyyagoyal  staff     96  4 Sep 19:33 .vscode-shared
--rw-r--r--   1 navyyagoyal  staff     42 30 Nov 00:11 .zprofile
--rw-------   1 navyyagoyal  staff  40455 30 Nov 02:50 .zsh_history
-drwx------  41 navyyagoyal  staff   1312 30 Nov 02:50 .zsh_sessions
-drwxr-xr-x   4 navyyagoyal  staff    128 13 Nov 23:14 API_Practical
-drwx------@  4 navyyagoyal  staff    128 25 Nov 10:44 Applications
-drwxr-xr-x   7 navyyagoyal  staff    224 14 Sep 19:19 assigment
--rw-r--r--@  1 navyyagoyal  staff      0 14 Sep 14:08 assigment2.html
-drwxr-xr-x   4 navyyagoyal  staff    128 30 Nov 01:18 cse103_lab
-drwxr-xr-x@  6 navyyagoyal  staff    192 17 Sep 14:02 CSS.html
--rw-r--r--@  1 navyyagoyal  staff    284 16 Sep 11:17 cssclass.html
-drwxr-xr-x@ 13 navyyagoyal  staff    416  5 Nov 13:49 cssownpractice.html
-drwx------+  7 navyyagoyal  staff    224 30 Nov 03:07 Desktop
-drwxr-xr-x   7 navyyagoyal  staff    224 30 Nov 02:26 developer-portfolio
-drwxr-xr-x   9 navyyagoyal  staff    288 17 Nov 19:04 DeveloperPortfolio
-drwxr-xr-x   5 navyyagoyal  staff    160 17 Nov 19:14 DeveloperPortfolio_Backups
-drwx------+  5 navyyagoyal  staff    160 24 Nov 14:12 Documents
-drwx------+ 19 navyyagoyal  staff    608 30 Nov 02:42 Downloads
-drwxr-xr-x@  2 navyyagoyal  staff     64  8 Oct 11:10 folder1
-drwxr-xr-x@  3 navyyagoyal  staff     96 18 Oct 22:53 homework2.html
--rw-r--r--@  1 navyyagoyal  staff      0  4 Sep 19:36 html
-drwxr-xr-x  13 navyyagoyal  staff    416 14 Sep 14:06 html folder
--rw-r--r--@  1 navyyagoyal  staff      0  6 Sep 01:21 index.html
-drwx------@ 92 navyyagoyal  staff   2944 18 Oct 22:39 Library
-drwx------   5 navyyagoyal  staff    160  4 Oct 01:33 Movies
-drwx------+  5 navyyagoyal  staff    160 28 Nov 17:01 Music
-drwxr-xr-x@  3 navyyagoyal  staff     96 27 Sep 14:35 newwebsite.html
--rw-r--r--   1 navyyagoyal  staff     12  8 Oct 11:16 notes.txt
--rwxrw-r--   1 navyyagoyal  staff      9  6 Oct 10:32 p1.py.save
-drwx------+  4 navyyagoyal  staff    128  4 Sep 18:48 Pictures
-drwxr-xr-x@  6 navyyagoyal  staff    192 21 Oct 17:22 portfolio
--rw-r--r--@  1 navyyagoyal  staff   1222 21 Oct 11:19 portfolio.html
-drwxr-xr-x   7 navyyagoyal  staff    224  8 Oct 12:09 practice
-drwxr-xr-x+  5 navyyagoyal  staff    160 28 Nov 12:07 Public
-USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
-_windowserver      911  12.3  1.2 492709936 199280   ??  Ss   22Sep26 2374:08.10 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
-root               572  11.7  0.1 488844272  10480   ??  Ss   22Sep26  21:08.73 /usr/libexec/opendirectoryd
-navyyagoyal       1541   8.3  0.6 489506704  95168   ??  S    22Sep26 352:53.49 /System/Library/CoreServices/ControlCenter.app/Contents/MacOS/ControlCenter
-navyyagoyal      25160   5.0  1.2 489322496 199184   ??  R    11:54PM  23:08.81 /Applications/RustDesk.app/Contents/MacOS/RustDesk
-navyyagoyal      24989   2.4  0.8 561844640 142176   ??  Ss   10:59PM   4:14.65 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
-_driverkit       85984   1.6  0.3 488915856  45408   ??  Ss   11Nov26  79:35.94 /System/Library/DriverExtensions/AppleCentauriAlpha.dext/AppleCentauriAlpha com.apple.driver.AppleCentauriAlpha 0x1000cbe90 com.apple.driver.AppleCentauriAlpha
-navyyagoyal      99342   1.4  0.1 488905104  15552   ??  S    17Nov26   4:00.38 /usr/libexec/replayd
-navyyagoyal      24751   1.3  1.2 495775440 196320   ??  S     7:11PM   9:06.16 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari
-navyyagoyal      25190   1.2  0.1 465323920  16224   ??  Ss   11:54PM   1:36.44 /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTEncoderXPCService.xpc/Contents/MacOS/VTEncoderXPCService
-Filesystem                               Size    Used   Avail Capacity iused ifree %iused  Mounted on
-/dev/disk3s1s1                          460Gi    13Gi   343Gi     4%    484k  3.6G    0%   /
-devfs                                   201Ki   201Ki     0Bi   100%     696     0  100%   /dev
-/dev/disk3s6                            460Gi   2.0Gi   343Gi     1%       2  3.6G    0%   /System/Volumes/VM
-/dev/disk3s2                            460Gi    11Gi   343Gi     4%    1.3k  3.6G    0%   /System/Volumes/Preboot
-/dev/disk3s4                            460Gi    53Mi   343Gi     1%     114  3.6G    0%   /System/Volumes/Update
-/dev/disk1s2                            550Mi   6.0Mi   527Mi     2%       1  5.4M    0%   /System/Volumes/xarts
-/dev/disk1s1                            550Mi   5.9Mi   527Mi     2%      42  5.4M    0%   /System/Volumes/iSCPreboot
-/dev/disk1s3                            550Mi   6.6Mi   527Mi     2%     904  5.4M    0%   /System/Volumes/Hardware
-/dev/disk3s5                            460Gi    88Gi   343Gi    21%    846k  3.6G    0%   /System/Volumes/Data
-map auto_home                             0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
-/dev/disk3s3                            460Gi   3.7Gi   343Gi     2%     149  3.6G    0%   /Volumes/Recovery
-/Applications/iCloudEMSV2.app/Wrapper   460Gi    69Gi   364Gi    16%    641k  3.8G    0%   /private/var/folders/xw/xnh3xw451qj2tjjhdwpfws9h0000gn/X/7CB7C2F5-07EE-50B6-8FDF-677B4031D2EC
-/dev/disk2s1                            5.0Gi   1.3Gi   3.7Gi    26%      49   39M    0%   /System/Volumes/Update/SFR/mnt1
-/dev/disk4s1                             99Mi    72Mi    27Mi    73%     343  4.3G    0%   /Volumes/rustdesk-1.5.3
-total 208
-drwxr-x---@ 49 navyyagoyal  staff   1568 30 Nov 02:50 .
-drwxr-xr-x   5 root         admin    160 22 Sep 05:24 ..
-drwxr-xr-x@ 16 navyyagoyal  staff    512  4 Oct 01:49 .anydesk
--r--------   1 navyyagoyal  staff      7  4 Sep 18:48 .CFUserTextEncoding
-drwxr-x--x   3 navyyagoyal  staff     96 30 Nov 00:33 .config
-drwx------@  8 navyyagoyal  staff    256 23 Nov 12:43 .copilot
--rw-r--r--@  1 navyyagoyal  staff  24580 30 Nov 01:22 .DS_Store
--rw-r--r--   1 navyyagoyal  staff    107 13 Nov 23:14 .gitconfig
--rw-r--r--   1 navyyagoyal  staff      0  3 Oct 12:11 .hidden-config
--rw-------   1 navyyagoyal  staff     20 30 Nov 02:22 .lesshst
+-rw-------   1 navyyagoyal  staff     20 30 Nov 03:19 .lesshst
 drwxr-xr-x   3 navyyagoyal  staff     96 30 Nov 00:12 .local
 drwxr-xr-x   5 navyyagoyal  staff    160 20 Nov 02:19 .npm
 drwx------+ 77 navyyagoyal  staff   2464 29 Nov 20:29 .Trash
@@ -199,15 +49,15 @@ drwxr-xr-x@  6 navyyagoyal  staff    192 21 Oct 17:22 portfolio
 drwxr-xr-x   7 navyyagoyal  staff    224  8 Oct 12:09 practice
 drwxr-xr-x+  5 navyyagoyal  staff    160 28 Nov 12:07 Public
 USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
-navyyagoyal      25160  29.9  1.2 489339152 209616   ??  S    11:54PM  25:02.17 /Applications/RustDesk.app/Contents/MacOS/RustDesk
-_windowserver      911  25.0  1.2 492656416 203776   ??  Ss   22Sep26 2375:45.77 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
-navyyagoyal      28184   3.9  0.5 489342240  84848   ??  S     2:50AM   0:10.19 /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
-navyyagoyal      99342   2.2  0.1 488916112  18912   ??  S    17Nov26   4:17.97 /usr/libexec/replayd
-_driverkit       85984   1.9  0.3 488915856  45632   ??  Ss   11Nov26  79:51.45 /System/Library/DriverExtensions/AppleCentauriAlpha.dext/AppleCentauriAlpha com.apple.driver.AppleCentauriAlpha 0x1000cbe90 com.apple.driver.AppleCentauriAlpha
-navyyagoyal      26861   1.8  5.1 562831840 859024   ??  Ss   12:28AM   4:43.61 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
-navyyagoyal      24751   1.4  1.1 495725936 188000   ??  S     7:11PM   9:29.14 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari
-navyyagoyal      25190   1.3  0.1 465323968  16944   ??  Ss   11:54PM   1:44.89 /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTEncoderXPCService.xpc/Contents/MacOS/VTEncoderXPCService
-navyyagoyal      24989   1.2  1.7 561846400 279440   ??  Ss   10:59PM   4:29.49 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+navyyagoyal      25160   7.3  1.4 489361200 230496   ??  R    11:54PM  25:30.30 /Applications/RustDesk.app/Contents/MacOS/RustDesk
+_windowserver      911   6.2  1.2 492577904 203696   ??  Ss   22Sep26 2376:06.88 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+navyyagoyal      24989   2.0  1.2 561851856 203952   ??  Ss   10:59PM   4:32.34 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+navyyagoyal      28184   1.9  0.5 489346576  86000   ??  S     2:50AM   0:11.61 /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
+navyyagoyal      99342   1.7  0.1 488915552  18032   ??  S    17Nov26   4:21.84 /usr/libexec/replayd
+_driverkit       85984   1.6  0.3 488916416  45296   ??  Ss   11Nov26  79:54.88 /System/Library/DriverExtensions/AppleCentauriAlpha.dext/AppleCentauriAlpha com.apple.driver.AppleCentauriAlpha 0x1000cbe90 com.apple.driver.AppleCentauriAlpha
+navyyagoyal       1541   1.3  0.5 489506704  87568   ??  S    22Sep26 353:08.98 /System/Library/CoreServices/ControlCenter.app/Contents/MacOS/ControlCenter
+navyyagoyal      24751   1.3  1.0 495645344 174928   ??  S     7:11PM   9:36.00 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari
+navyyagoyal      25190   1.3  0.1 465323920  16832   ??  Ss   11:54PM   1:46.78 /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTEncoderXPCService.xpc/Contents/MacOS/VTEncoderXPCService
 Filesystem                               Size    Used   Avail Capacity iused ifree %iused  Mounted on
 /dev/disk3s1s1                          460Gi    13Gi   343Gi     4%    484k  3.6G    0%   /
 devfs                                   201Ki   201Ki     0Bi   100%     696     0  100%   /dev
