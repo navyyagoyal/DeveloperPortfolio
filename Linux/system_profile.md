@@ -1,27 +1,34 @@
-# System Profile
+k# System Profile
 
 | Component | Specification |
-|---|---|
-| CPU | (your model, X cores) |
-| Total RAM | ... |
-| Available RAM | ... |
-| Storage | ... GB, SSD |
-| OS and kernel | macOS ..., Darwin ... |
+|-----------|---------------|
+| CPU Model | AMD EPYC 7763 64-Core Processor |
+| CPU Cores | 2 |
+| Total RAM | 7.8Gi |
+| Available RAM | 5.9Gi |
+| Primary Storage | 32G |
+| Operating System | Ubuntu 24.04.5 LTS |
+| Kernel Version | 6.8.0-1070-azure |
 
 ## Binary Number Representation
 
-### Decimal 75 to binary
-75 ÷ 2 = 37 remainder 1
-37 ÷ 2 = 18 remainder 1
-18 ÷ 2 = 9 remainder 0
-9 ÷ 2 = 4 remainder 1
-4 ÷ 2 = 2 remainder 0
-2 ÷ 2 = 1 remainder 0
-1 ÷ 2 = 0 remainder 1
-Read the remainders bottom to top: 75 = 1001011
+### Decimal 75 to Binary
+- 75 ÷ 2 = 37 remainder 1
+- 37 ÷ 2 = 18 remainder 1
+- 18 ÷ 2 = 9 remainder 0
+- 9 ÷ 2 = 4 remainder 1
+- 4 ÷ 2 = 2 remainder 0
+- 2 ÷ 2 = 1 remainder 0
+- 1 ÷ 2 = 0 remainder 1
 
-### Binary 110101 to decimal
-1×32 + 1×16 + 0×8 + 1×4 + 0×2 + 1×1 = 53
+Reading the remainders from bottom to top: **75 = 1001011**
+
+### Binary 110101 to Decimal
+| Bit | 1 | 1 | 0 | 1 | 0 | 1 |
+|-----|---|---|---|---|---|---|
+| Weight | 32 | 16 | 8 | 4 | 2 | 1 |
+
+32 + 16 + 0 + 4 + 0 + 1 = **53**
 
 ### Why binary?
-(one sentence in your own words)
+Computers use binary because transistors have two stable states (on and off), which makes hardware simple and reliable.
