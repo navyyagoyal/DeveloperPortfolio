@@ -1,3 +1,34 @@
+
+# API Data Analysis Report
+
+## 1. Introduction
+This project demonstrates fetching and analyzing data
+using public REST APIs with curl and jq.
+
+## 2. Tools Used
+- curl: Fetches API responses.
+- jq: Parses and extracts JSON data.
+
+## 3. APIs Used
+- JSONPlaceholder Posts API
+- GitHub Users API
+- GitHub Repositories API
+
+## 4. Analysis Results
+- Total sample posts: 100
+- GitHub public repositories: 8
+- GitHub followers: 1
+- GitHub following: 0
+
+## 5. Files Created
+- sample_posts.json
+- github_profile.json
+- repositories.json
+- api_summary.md
+
+## 6. Conclusion
+Public API data was successfully retrieved,
+stored in JSON files, and analyzed using jq.
 # API Summary
 
 ## What is a REST API?
