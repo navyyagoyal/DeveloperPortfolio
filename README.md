@@ -10,7 +10,7 @@ Beginner Developer Ecosystem Portfolio (Semester 1 capstone) for CSE103, K.R. Ma
 
 ## Links
 - GitHub: https://github.com/navyyagoyal
-- LinkedIn: YOUR_LINKEDIN_URL
+- LinkedIn: https://www.linkedin.com/in/navya-goyal-1a1045428/
 - Website: https://navyyagoyal.github.io/DeveloperPortfolio
 
 ## Screenshots
