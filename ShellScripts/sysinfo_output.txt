@@ -1,11 +1,18 @@
 ==========================================
-Name: Navya | Roll No: 2601201013 | Date: Mon Nov 30 03:24:53 IST 2026
+       SYSTEM INFORMATION REPORT
 ==========================================
-CPU Model: 
-CPU Cores: 
+Name: Navya | Roll No: 2601201013 | Date: Mon Nov 30 11:53:05 IST 2026
 ------------------------------------------
-Memory:
+CPU Model: Apple M5
+CPU Cores: 10
 ------------------------------------------
-Top 3 processes by CPU:
+Total Memory: 16.0 GB
+Memory Usage: 15G used (2890M wired, 3334M compressor), 270M unused.
+------------------------------------------
+Top 3 Processes by CPU Usage:
+  2.7   911 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  0.7 29111 /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
+  0.7 25359 /Applications/WhatsApp.app/Contents/MacOS/WhatsApp
+------------------------------------------
+Report generated successfully.
 ==========================================
-Report generated successfully

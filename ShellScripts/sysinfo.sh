@@ -2,15 +2,30 @@
 # Author: Navya
 
 echo "=========================================="
+echo "       SYSTEM INFORMATION REPORT"
+echo "=========================================="
+
 echo "Name: Navya | Roll No: 2601201013 | Date: $(date)"
-echo "=========================================="
-echo "CPU Model: $(lscpu | grep 'Model name' | sed 's/Model name:[ ]*//')"
-echo "CPU Cores: $(lscpu | grep '^CPU(s):' | awk '{print $2}')"
 echo "------------------------------------------"
-echo "Memory:"
-free -h | awk '/^Mem:/ {print "Total: " $2 "  Used: " $3}'
+
+CPU_MODEL=$(system_profiler SPHardwareDataType | awk -F': ' '/Chip:/ {print $2; exit}')
+CPU_CORES=$(sysctl -n hw.ncpu)
+
+echo "CPU Model: $CPU_MODEL"
+echo "CPU Cores: $CPU_CORES"
+
 echo "------------------------------------------"
-echo "Top 3 processes by CPU:"
-ps aux --sort=-%cpu | head -4
+
+TOTAL_MEMORY=$(sysctl -n hw.memsize | awk '{printf "%.1f GB", $1/1024/1024/1024}')
+USED_MEMORY=$(top -l 1 -n 0 | awk '/PhysMem:/ {sub(/^PhysMem:[[:space:]]*/, ""); print; exit}')
+
+echo "Total Memory: $TOTAL_MEMORY"
+echo "Memory Usage: $USED_MEMORY"
+
+echo "------------------------------------------"
+echo "Top 3 Processes by CPU Usage:"
+ps -A -o %cpu=,pid=,comm= | sort -nr | head -3
+
+echo "------------------------------------------"
+echo "Report generated successfully."
 echo "=========================================="
-echo "Report generated successfully"
